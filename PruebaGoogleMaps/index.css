@@ -1,0 +1,108 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5f9;
+    color: #222;
+}
+
+/* Encabezado */
+
+header {
+    background-color: #12172b;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Contenido principal */
+
+main {
+    padding: 25px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+/* Panel de planificación */
+
+.panel {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.panel h2 {
+    margin-bottom: 10px;
+}
+
+.panel p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* Botones */
+
+.botones {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #4338ca;
+    color: white;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #312e81;
+}
+
+#limpiar {
+    background-color: #555;
+}
+
+#limpiar:hover {
+    background-color: #333;
+}
+
+/* Información del recorrido */
+
+#informacion,
+#resultado {
+    margin-top: 12px;
+    line-height: 1.7;
+}
+
+#resultado h3 {
+    margin-bottom: 5px;
+}
+
+/* Mapa */
+
+.contenedor-mapa {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#mapa {
+    width: 100%;
+    height: 550px;
+    border-radius: 8px;
+}

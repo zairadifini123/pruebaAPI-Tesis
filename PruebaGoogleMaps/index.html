@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prueba Google Maps - ALMAS</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Planificación de recorridos</h1>
+        <p>Prueba de Google Maps para ALMAS</p>
+    </header>
+
+    <main>
+
+        <section class="panel">
+
+            <h2>Armado del recorrido</h2>
+
+            <p>
+                Hacé clic sobre el mapa para agregar
+                las ubicaciones del recorrido.
+            </p>
+
+            <div class="botones">
+
+                <button id="calcular">
+                    Calcular recorrido
+                </button>
+
+                <button id="limpiar">
+                    Limpiar ubicaciones
+                </button>
+
+            </div>
+
+            <div id="informacion">
+                Todavía no hay ubicaciones agregadas.
+            </div>
+
+            <div id="resultado"></div>
+
+        </section>
+
+        <section class="contenedor-mapa">
+
+            <div id="mapa"></div>
+
+        </section>
+
+    </main>
+  <script src="index.js"></script>
+
+    <script
+        async
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC-ETWOMfWm-Dpm1s5mL3VgJe9xBlwOuoc &callback=initMap&v=weekly">
+    </script>
+</body>
+</html>
